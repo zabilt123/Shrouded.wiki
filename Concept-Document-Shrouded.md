@@ -4,7 +4,7 @@
 
 ## Contents
 1. [GAME OVERVIEW](https://github.com/zabilt123/The-world-above/wiki/_new#1-game-overview) 
-   1. [HIGH CONCEPT](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#11-high-concept)
+   1. [HIGH CONCEPT](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#4-the-premise)
 1. [GAME FEATURES](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#2-game-features)
    1. [UNIQUE SELLING POINTS](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#21-unique-selling-points)
 1. [GAME OBJECTIVES](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#3-game-objectives) 
