@@ -3,15 +3,15 @@
 
 
 ## Contents
-1. [GAME OVERVIEW](https://github.com/zabilt123/Shrouded/wiki/Concept-Document-Shrouded/_edit#1-game-overview) 
-   1. [HIGH CONCEPT](https://github.com/zabilt123/Shrouded/wiki/Concept-Document-Shrouded/_edit#11-high-concept)
-1. [GAME FEATURES](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#2-game-features)
-   1. [UNIQUE SELLING POINTS](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#21-unique-selling-points)
-1. [GAME OBJECTIVES](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#3-game-objectives) 
-   1. [SUB OBJECTIVES](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#sub-objectives)
-1. [PREMISE](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#4-the-premise)
-   1. [GAME SETTING](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#41-game-setting)
-   1. [PLAYERS ROLE](https://github.com/zabilt123/Shrouded/wiki/Shrouded/_edit#42-players-role)
+1. [GAME OVERVIEW](https://github.com/zabilt123/Shrouded/wiki/Concept-Document-Shrouded#1-game-overview) 
+   1. [HIGH CONCEPT](https://github.com/zabilt123/Shrouded/wiki/Concept-Document-Shrouded#11-high-concept)
+1. [GAME FEATURES](https://github.com/zabilt123/Shrouded/wiki/Shrouded#2-game-features)
+   1. [UNIQUE SELLING POINTS](https://github.com/zabilt123/Shrouded/wiki/Shrouded#21-unique-selling-points)
+1. [GAME OBJECTIVES](https://github.com/zabilt123/Shrouded/wiki/Shrouded#3-game-objectives) 
+   1. [SUB OBJECTIVES](https://github.com/zabilt123/Shrouded/wiki/Shrouded#sub-objectives)
+1. [PREMISE](https://github.com/zabilt123/Shrouded/wiki/Shrouded#4-the-premise)
+   1. [GAME SETTING](https://github.com/zabilt123/Shrouded/wiki/Shrouded#41-game-setting)
+   1. [PLAYERS ROLE](https://github.com/zabilt123/Shrouded/wiki/Shrouded#42-players-role)
 
 ***
 
