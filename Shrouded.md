@@ -39,5 +39,15 @@ Shrouded is a stealth-based puzzle game where you take control of a military spy
 
 ***
 
-# Game Objectives
-In this game you go through a few famous 
+# 3. Game Objectives
+In this game, you go through a few famous cities and try to collect intel on world leaders, the only issue being is how to get to them. Use your surroundings and avoid making noise to evade the soldiers guarding the world leaders!
+### Sub-Objectives
+There will be many optional challenges while making your way to the world leader, try to complete them all for unlockable accessories and costumes
+
+***
+ # 4. The Premise
+Shrouded is a stealth-based puzzle game where featuring you playing as a military spy from the United States who must use his special skills to get through military personnel of different countries without being spotted. Use your surroundings and environment to distract and slip by them so you can hear conversations of world leaders and gather intel. Once you've obtained the intel you needed, rush back to the pickup point without being spotted again and get out alive!
+## 4.1 Game Setting
+There will be a multitude of different countries where the game will take place all of them have many distinct features and will be as if you were there yourself
+## 4.2 Player's role
+The player will take on the role of a military spy and figure out what path is the best to take to remain hidden to record intel said out loud by world leaders
